@@ -1,0 +1,30 @@
+{
+    "product":  "FalconRescue",
+    "version":  "1.0.0",
+    "released_at":  "2026-12-25",
+    "signer":  "北京猎鹰安全科技有限公司",
+    "files":  [
+                  {
+                      "name":  "FalconRescue-Setup-1.0.0-x64.exe",
+                      "kind":  "gui",
+                      "size":  11668824,
+                      "sha256":  "6ff8204707c24f42453f57ee7f0afb1e20d445ba22c08cd105ee6247e8091cd2",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.0-x64.exe",
+                      "kind":  "gui",
+                      "size":  11588472,
+                      "sha256":  "05f04f5cc1c29a9fbe75b33300336d0f0a80f5180e597aea9987fba741812577",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.0-x64.zip",
+                      "kind":  "gui",
+                      "size":  17823877,
+                      "sha256":  "cbf9cb3e6cf686226d01111e4f82a86bd270317e95e4c9bf0bf05c93f088d0a3",
+                      "contains_driver":  false
+                  }
+              ],
+    "notes":  "猎鹰安全数据恢复急救箱 v1.0.0 正式版：支持误删除、清空回收站、误格式化、分区丢失与 RAW 损坏分区的只读深度恢复（覆盖 NTFS/FAT/exFAT/ReFS/APFS/HFS+/ext4/XFS/Btrfs 等 15+ 种文件系统及百余种文件签名雕刻），支持边扫边看与实时预览；内置 S.M.A.R.T. 硬盘健康诊断、多阶段坏道容错镜像备份、多盘 RAID 虚拟重组与系统历史卷影恢复、损坏文档/图片/视频/数据库修复、勒索受损残存内容抢救、可信安全空间高强度加密备份及微信记录恢复，支持客户端在线多线路一键升级。"
+}

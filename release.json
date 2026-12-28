@@ -1,0 +1,30 @@
+{
+    "product":  "FalconRescue",
+    "version":  "1.0.1",
+    "released_at":  "2026-12-28",
+    "signer":  "北京猎鹰安全科技有限公司",
+    "files":  [
+                  {
+                      "name":  "FalconRescue-Setup-1.0.1-x64.exe",
+                      "kind":  "gui",
+                      "size":  11701064,
+                      "sha256":  "51beda159251fa00491aa8e9652af0a9b0e8c88c0bd6e6009b94fec124745433",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.1-x64.exe",
+                      "kind":  "gui",
+                      "size":  11616176,
+                      "sha256":  "7cb2991b114a4086d6214c5b84dce26d052a73ce5faa893febc73dd107c626d6",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.1-x64.zip",
+                      "kind":  "gui",
+                      "size":  17870669,
+                      "sha256":  "544bed1700dec6cb2fbb5867de836ad9e9ccaaac4943d97efac19f0d35fc769b",
+                      "contains_driver":  false
+                  }
+              ],
+    "notes":  "猎鹰安全数据恢复急救箱 v1.0.1：修复勒索受损评估对 Windows 系统与应用程序正常格式（.pf/.woff/.model/.wav/.rs/.jrs/.regtrans-ms/.sys 等）的误报，无其他加密迹象的高熵随机文件统一返回 unknown；补齐 12+ 类常见中英文勒索信命名与空格/下划线/短横线归一化匹配，并增加正文双层特征核验排除 7-Zip readme.txt 等软件说明文件；修正未知介质卷启用 TRIM 时的准确提示表述；全量 EXE/DLL 嵌入 1.0.1 版本资源、启用控制流保护（CFG）并剥离编译机本地路径。"
+}

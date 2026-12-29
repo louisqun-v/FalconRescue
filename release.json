@@ -1,0 +1,30 @@
+{
+    "product":  "FalconRescue",
+    "version":  "1.0.2",
+    "released_at":  "2026-12-29",
+    "signer":  "北京猎鹰安全科技有限公司",
+    "files":  [
+                  {
+                      "name":  "FalconRescue-Setup-1.0.2-x64.exe",
+                      "kind":  "gui",
+                      "size":  11705936,
+                      "sha256":  "7ad99c3c09618d6bd0f275b05f43307aada6c908c6ba616b1427a5acaae6cdfa",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.2-x64.exe",
+                      "kind":  "gui",
+                      "size":  11617040,
+                      "sha256":  "c36fef803833d3f0668359d38d3aa9422619a5d4b9418f3bd07696d88d315d27",
+                      "contains_driver":  false
+                  },
+                  {
+                      "name":  "FalconRescue-Portable-1.0.2-x64.zip",
+                      "kind":  "gui",
+                      "size":  17870421,
+                      "sha256":  "d81153957c34ec499c9001116950dcfeb4f125dfa96a69eba84baa262636191f",
+                      "contains_driver":  false
+                  }
+              ],
+    "notes":  "猎鹰安全数据恢复急救箱 v1.0.2：将勒索信与后缀特征改为归一化 64-bit FNV-1a 哈希表（零加壳、零混淆），彻底消除 .rdata 明文勒索短语簇导致的 Microsoft Defender 静态误报；补齐保留原后缀（已知格式头损坏+随机密文）与同目录未知后缀批量随机文件（\u003e=3）两类零日勒索识别能力，并在返回结果与 coverage 中输出 unknown 文件数量；勒索信正文判定以明确勒索内容为准，不受夹带 Copyright/许可证字样干扰；全量 EXE/DLL 嵌入 1.0.2 版本资源、启用控制流保护（CFG）并剥离编译机本地路径。"
+}
